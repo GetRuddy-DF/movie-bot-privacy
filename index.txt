@@ -1,0 +1,11 @@
+Privacy Policy
+
+RU:
+Данный бот не собирает, не хранит и не передаёт персональные данные пользователей.
+Сообщения используются исключительно для обработки запросов и улучшения работы бота.
+Используя бота, вы соглашаетесь с данной политикой конфиденциальности.
+
+EN:
+This bot does not collect, store, or share users’ personal data.
+Messages are used only to process requests and improve the bot’s functionality.
+By using this bot, you agree to this Privacy Policy.
